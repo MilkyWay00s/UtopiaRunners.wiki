@@ -7,8 +7,11 @@
 - 때문에 본래 Git을 사용하기 위해서는 Git Bash를 이용하여 cmd로 git을 다뤄야하나. 직관성, 편의성, 난이도 등의 문제로 이를 편하게 해주는 GitHub Desktop을 사용한다.
 - 깃 데탑에 대한 이야기는 나중에 다시 하겠다.
 <img width="581" height="454" alt="image" src="https://github.com/user-attachments/assets/f3232ba3-f8af-4c46-ad92-8e248d932270" />
+
 - <git의 git bash를 이용한 cmd작업 이미지>
+
 <img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/96715a76-7d21-4713-9b7b-182ec8851a31" />
+
 - <참조 이미지>
 
 ## 형상관리 방식에 대해
