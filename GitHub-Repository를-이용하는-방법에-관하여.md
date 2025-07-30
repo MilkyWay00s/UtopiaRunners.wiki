@@ -15,7 +15,7 @@
 - <참조 이미지>
 
 ## 형상관리 방식에 대해
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/091c8df7-e644-4b87-8f2d-58ae9bd375f2" />
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/091c8df7-e644-4b87-8f2d-58ae9bd375f2" />
 - 위는 깃허브의 기본 작동 구조이다.
 - 그림만 봐서는 잘 이해가 안될수도 있는데 온라인의 원격 리포지토리에서 프로젝트가 저장, 관리되며 이를 본인의 컴퓨터(이하 로컬영역)에 끌어와서 작업을 하고, 업데이트를 하고, 작업을 마치면 원격에 적용시키는 방식으로 작동한다.
 
