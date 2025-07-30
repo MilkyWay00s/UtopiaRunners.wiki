@@ -8,5 +8,5 @@
 # Clone
 <img width="598" height="409" alt="image" src="https://github.com/user-attachments/assets/8cd17168-d369-44b3-ad7d-b9de8004c3e7" />
 
-마찬가지로 초기화면은 기억이 안나지만 해당위치의 clone버튼을 우선 찾자. 누르면,
+- 마찬가지로 초기화면은 기억이 안나지만 해당위치의 clone버튼을 우선 찾자. 누르면,
 <img width="613" height="618" alt="image" src="https://github.com/user-attachments/assets/f7f649b7-9438-4742-b64d-0cb8842c1f3c" />
