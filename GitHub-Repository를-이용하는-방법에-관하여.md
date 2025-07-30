@@ -8,8 +8,9 @@
 - 깃 데탑에 대한 이야기는 나중에 다시 하겠다.
 <img width="581" height="454" alt="image" src="https://github.com/user-attachments/assets/f3232ba3-f8af-4c46-ad92-8e248d932270" />
 - <git의 git bash를 이용한 cmd작업 이미지>
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/96715a76-7d21-4713-9b7b-182ec8851a31" />
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/96715a76-7d21-4713-9b7b-182ec8851a31" />
 - <참조 이미지>
+
 ## 형상관리 방식에 대해
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/091c8df7-e644-4b87-8f2d-58ae9bd375f2" />
 - 위는 깃허브의 기본 작동 구조이다.
